@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharktail Studio - Games</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="Bilder/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="startpage.html"><img src="Bilder/Sharktail_banner.png" alt="Sharktail Studio" class="banner"></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Startseite</a></li>
+                <li><a href="games.html" class="active">Games</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="aboutus.html">Über uns</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Game-Bereich -->
+    <main class="game-section">
+        <h1>Unsere Spiele</h1>
+        <article class="game-item">
+            <h2>Project Icarus</h2>
+            <p>Dies ist der Codename für unser anstehendes Projekt.</p>
+            <a href="#" class="cta-button">Mehr erfahren</a>
+        </article>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Sharktail Studio. Alle Rechte vorbehalten.</p>
+    </footer>
+    <script>
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

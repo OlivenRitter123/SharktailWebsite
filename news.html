@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharktail Studio - News</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="Bilder/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="startpage.html"><img src="Bilder/Sharktail_banner.png" alt="Sharktail Studio" class="banner"></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Startseite</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="news.html" class="active">News</a></li>
+                <li><a href="aboutus.html">Über uns</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- News-Bereich -->
+    <main class="news-section">
+        <h1>Latest News</h1>
+
+        <article class="news-item">
+            <h2>Webseite im Aufbau </h2>
+            <p class="date">Veröffentlicht: 21 Februar, 2025</p>
+            <p>Wir freuen uns, euch mitteilen zu können, dass wir gerade an der Webseite arbeiten. In nur einem Monat sollte die Webseite dann fertig sein.</p>
+            <a href="#" class="cta-button">Read More</a>
+        </article>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Sharktail Studio. All rights reserved.</p>
+    </footer>
+    <script>
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

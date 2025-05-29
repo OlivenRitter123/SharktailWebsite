@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharktail Studio</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/Bilder/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#"><img src="/Bilder/Sharktail_banner.png" alt="Sharktail Studio" class="banner"></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Startseite</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="aboutus.html">Über uns</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+
+    <!-- Hero-Bereich (Intro) -->
+    <header class="hero">
+        <h1>Willkommen bei Sharktail Studio</h1>
+        <p>Diese Website ist gerade im Aufbau.</p>
+        <a href="news.html" class="cta-button">Mehr erfahren</a>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </header>
+
+    <!-- Social Media Bereich -->
+    <section class="social-media">
+        <h2>Folge uns auf Social Media</h2>
+        <div class="social-links">
+            <a href="https://x.com/Sharktail_info/" target="_blank">
+                <img src="/Bilder/x-icon.png" alt="X">
+            </a>
+            <a href="https://www.instagram.com/sharktail_studio/" target="_blank">
+                <img src="/Bilder/instagram-icon.png" alt="Instagram">
+            </a>
+            <a href="https://www.reddit.com/user/Sharktail_studio/" target="_blank">
+                <img src="/Bilder/reddit-icon.png" alt="Reddit">
+            </a>
+            <a href="https://www.youtube.com/channel/UCoJwyrS_IHf9nfARX4CGb2w" target="_blank">
+                <img src="/Bilder/youtube-icon.png" alt="Youtube">
+            </a>
+        </div>
+    </section>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+    
+</body>
+</html>

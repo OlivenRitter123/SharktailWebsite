@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharktail Studio - Kontakt</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="Bilder/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="startpage.html"><img src="Bilder/Sharktail_banner.png" alt="Sharktail Studio" class="banner"></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Startseite</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="aboutus.html">Über uns</a></li>
+                <li><a href="contact.html" class="active">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Kontakt-Bereich -->
+    <main class="contact-section">
+        <h1>Kontakt</h1>
+        <p>Wir freuen uns, von dir zu hören! Wenn du Fragen hast oder mit uns in Kontakt treten möchtest, nutze bitte das folgende Formular:</p>
+        
+        <form action="/contact.php" method="POST" class="contact-form">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">E-Mail:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Nachricht:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="cta-button">Absenden</button>
+        </form>
+
+        <p>Oder kontaktiere uns direkt über die E-Mail: <strong>support@sharktail-studio.com</strong></p>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </main>
+    <script>
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Sharktail Studio. Alle Rechte vorbehalten.</p>
+    </footer>
+
+</body>
+</html>
