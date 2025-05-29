@@ -1,0 +1,53 @@
+/* Navigation */
+nav {
+    background-color: #000;
+    padding: 20px 0; /* Mehr Abstand nach oben und unten */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}   
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* Banner in der Navbar */
+.banner {
+    height: 80px; /* Logo größer machen */
+    max-width: 100%; /* Maximale Breite, um das Logo auf verschiedenen Bildschirmgrößen zu skalieren */
+    filter: brightness(1.2); /* Helligkeit erhöhen, damit es auf dem dunklen Hintergrund auffällt */
+}
+
+/* Navigations-Links */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 8px 12px;
+    transition: all 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+    background-color: #000;
+    border-radius: 5px;
+}
