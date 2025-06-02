@@ -26,7 +26,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         $mail->Host = 'smtps.udag.de';
         $mail->SMTPAuth = true;
         $mail->Username = 'contact@sharktail-studio.com';    // dein Mailtrap-Username
-        $mail->Password = 'Dx#uNdG)D;xP!9*';           // dein Mailtrap-Passwort (vollständig!)
+        $mail->Password = 'cBzgC677K7Sryee.';           // dein Mailtrap-Passwort (vollständig!)
         $mail->Port = 465;
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
 
