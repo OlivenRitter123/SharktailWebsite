@@ -1,0 +1,109 @@
+/* Navigation */
+nav {
+    background-color: #000;
+    padding: 20px 0; /* Mehr Abstand nach oben und unten */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}   
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* Banner in der Navbar */
+.banner {
+    height: 80px; /* Logo größer machen */
+    max-width: 100%; /* Maximale Breite, um das Logo auf verschiedenen Bildschirmgrößen zu skalieren */
+    filter: brightness(1.2); /* Helligkeit erhöhen, damit es auf dem dunklen Hintergrund auffällt */
+}
+
+/* Navigations-Links */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 8px 12px;
+    transition: all 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+    background-color: #000;
+    border-radius: 5px;
+}
+
+/* Mobile Navigation */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #000;
+        padding: 0;
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+        margin: 0;
+    }
+
+    .nav-links li a {
+        display: block;
+        width: 100%;
+        padding: 15px 0;
+        color: white;
+        text-decoration: none;
+        border-top: 1px solid #000;
+    }
+
+    .nav-links li a:hover {
+        background-color: #444;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+.news-section {
+    padding-top: 130px; /* Mehr Abstand, um Platz für die Navigation zu schaffen */
+    text-align: left;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+.game-section {
+    padding-top: 130px; /* Mehr Abstand, um Platz für die Navigation zu schaffen */
+    text-align: left;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
