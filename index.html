@@ -3,25 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050608">
+    <meta name="description" content="Sharktail Studio – unabhängiges Game Development Studio.">
     <title>Sharktail Studio</title>
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/Bilder/favicon.ico">
-    
-    <!-- Google Fonts -->
+    <link rel="icon" href="Bilder/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-    
-    <!-- Stylesheet -->
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="nav.js" defer></script>
 </head>
 <body>
-
-    <!-- Navigation -->
-    <nav id="navbar">
+    <nav id="navbar" aria-label="Hauptnavigation">
         <div class="nav-container">
-            <a href="#"><img src="/Bilder/Sharktail_banner.png" alt="Sharktail Studio" class="banner"></a>
-            <ul class="nav-links">
-                <li><a href="index.html" class="active">Startseite</a></li>
+            <a class="brand" href="index.html" aria-label="Sharktail Studio – Startseite">
+                <img src="Bilder/Sharktail_banner.png" alt="Sharktail Studio" class="banner" width="190" height="67">
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Menü öffnen" aria-controls="primary-navigation" aria-expanded="false">☰</button>
+            <ul class="nav-links" id="primary-navigation">
+                <li><a href="index.html" class="active" aria-current="page">Startseite</a></li>
                 <li><a href="games.html">Games</a></li>
                 <li><a href="news.html">News</a></li>
                 <li><a href="aboutus.html">Über uns</a></li>
@@ -29,41 +29,22 @@
             </ul>
         </div>
     </nav>
-    
-
-    <!-- Hero-Bereich (Intro) -->
-    <header class="hero">
-        <h1>Willkommen bei Sharktail Studio</h1>
-        <p>Diese Website ist gerade im Aufbau.</p>
-        <a href="news.html" class="cta-button">Mehr erfahren</a>
-        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
-    </header>
-
-    <!-- Social Media Bereich -->
-    <section class="social-media">
-        <h2>Folge uns auf Social Media</h2>
-        <div class="social-links">
-            <a href="https://x.com/Sharktail_info/" target="_blank">
-                <img src="/Bilder/x-icon.png" alt="X">
-            </a>
-            <a href="https://www.instagram.com/sharktail_studio/" target="_blank">
-                <img src="/Bilder/instagram-icon.png" alt="Instagram">
-            </a>
-            <a href="https://www.reddit.com/user/Sharktail_studio/" target="_blank">
-                <img src="/Bilder/reddit-icon.png" alt="Reddit">
-            </a>
-            <a href="https://www.youtube.com/channel/UCoJwyrS_IHf9nfARX4CGb2w" target="_blank">
-                <img src="/Bilder/youtube-icon.png" alt="Youtube">
-            </a>
-        </div>
-    </section>
-
-    <script>
-        function toggleMenu() {
-            const navLinks = document.querySelector('.nav-links');
-            navLinks.classList.toggle('active');
-        }
-    </script>
-    
+    <main>
+        <header class="hero">
+            <h1>Willkommen bei Sharktail Studio</h1>
+            <p>Diese Website ist gerade im Aufbau.</p>
+            <a href="news.html" class="cta-button">Mehr erfahren</a>
+        </header>
+        <section class="social-media" aria-labelledby="social-heading">
+            <h2 id="social-heading">Folge uns auf Social Media</h2>
+            <div class="social-links">
+                <a href="https://x.com/Sharktail_info/" target="_blank" rel="noopener noreferrer" aria-label="Sharktail Studio auf X"><img src="Bilder/x-icon.png" alt=""></a>
+                <a href="https://www.instagram.com/sharktail_studio/" target="_blank" rel="noopener noreferrer" aria-label="Sharktail Studio auf Instagram"><img src="Bilder/instagram-icon.png" alt=""></a>
+                <a href="https://www.reddit.com/user/Sharktail_studio/" target="_blank" rel="noopener noreferrer" aria-label="Sharktail Studio auf Reddit"><img src="Bilder/reddit-icon.png" alt=""></a>
+                <a href="https://www.youtube.com/channel/UCoJwyrS_IHf9nfARX4CGb2w" target="_blank" rel="noopener noreferrer" aria-label="Sharktail Studio auf YouTube"><img src="Bilder/youtube-icon.png" alt=""></a>
+            </div>
+        </section>
+    </main>
+    <footer><p>&copy; 2026 Sharktail Studio. Alle Rechte vorbehalten.</p></footer>
 </body>
 </html>

@@ -3,90 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sharktail Studio - Über uns</title>
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="Bilder/favicon.ico">
-    
-    <!-- Google Fonts -->
+    <meta name="theme-color" content="#050608">
+    <meta name="description" content="Sharktail Studio – unabhängiges Game Development Studio.">
+    <title>Sharktail Studio – Über uns</title>
+    <link rel="icon" href="Bilder/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="nav.js" defer></script>
 </head>
 <body>
-
-    <!-- Navigation -->
-    <nav id="navbar">
+    <nav id="navbar" aria-label="Hauptnavigation">
         <div class="nav-container">
-            <a href="startpage.html"><img src="Bilder/Sharktail_banner.png" alt="Sharktail Studio" class="banner"></a>
-            <ul class="nav-links">
+            <a class="brand" href="index.html" aria-label="Sharktail Studio – Startseite">
+                <img src="Bilder/Sharktail_banner.png" alt="Sharktail Studio" class="banner" width="190" height="67">
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Menü öffnen" aria-controls="primary-navigation" aria-expanded="false">☰</button>
+            <ul class="nav-links" id="primary-navigation">
                 <li><a href="index.html">Startseite</a></li>
                 <li><a href="games.html">Games</a></li>
                 <li><a href="news.html">News</a></li>
-                <li><a href="aboutus.html" class="active">Über uns</a></li>
+                <li><a href="aboutus.html" class="active" aria-current="page">Über uns</a></li>
                 <li><a href="contact.html">Kontakt</a></li>
             </ul>
         </div>
     </nav>
-
-    <!-- About Us Bereich -->
     <main class="about-us-section">
         <h1>Über Sharktail Studio</h1>
-        <div class="about-us-content">
+        <section class="about-us-content" aria-labelledby="about-heading">
             <div class="text-content">
-                <h2>Wer wir sind</h2>
+                <h2 id="about-heading">Wer wir sind</h2>
                 <p>Sharktail Studio ist ein kreatives Team von Spieleentwicklern, die sich auf innovative und fesselnde Spielerlebnisse konzentrieren. Unser Ziel ist es, Spiele zu schaffen, die sowohl visuell als auch spielerisch beeindrucken.</p>
                 <p>Unsere Leidenschaft für Spiele und Technologie treibt uns dazu, ständig neue Ideen zu entwickeln und umzusetzen. Wir sind ein junges Team, das stets nach neuen Herausforderungen sucht.</p>
             </div>
-            <div class="image-content">
-                <img src="Bilder/team.jpg" alt="Sharktail Studio Team" class="team-image">
-            </div>
-        </div>
-        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
-
-        <section class="team-section">
-            <h2>Unser Team</h2>
+        </section>
+        <section class="team-section" aria-labelledby="team-heading">
+            <h2 id="team-heading">Unser Team</h2>
             <div class="team-members">
-                <div class="team-member">
-                    <div class="team-info">
-                        <h3>Oliver Schindler</h3>
+                <article class="team-member">
+                    <img src="Bilder/Oliver_pfb.jpg" alt="" class="team-photo" loading="lazy">
+                    <div class="team-info"><h3>Oliver Schindler</h3>
                         <p><strong>Aufgabe:</strong> Project Founder, Lead Development</p>
-                        <p><strong>Beschreibung:</strong> Verantwortlich für alles, was programmiert gehört, und führt alle Komponenten in Unity zusammen, einschließlich Sprites und anderer Assets.</p>
-                    </div>
-                </div>
-
-                <div class="team-member">
-                    <div class="team-info">
-                        <h3>Nicola Gugging</h3>
+                        <p><strong>Beschreibung:</strong> Verantwortlich für die Programmierung und führt die technischen Komponenten des Projekts zusammen.</p></div>
+                </article>
+                <article class="team-member">
+                    <img src="Bilder/Nicola_pfb.jpg" alt="" class="team-photo" loading="lazy">
+                    <div class="team-info"><h3>Nicola Gugging</h3>
                         <p><strong>Aufgabe:</strong> Lead Designer</p>
-                        <p><strong>Beschreibung:</strong> Verantwortlich für Character Design, World Design, Wunkus, alle Game Sprites usw. </p>
-                    </div>
-                </div>
-
-                <div class="team-member">
-                    <div class="team-info">
-                        <h3>Dario Melchart</h3>
-                        <p><strong>Aufgabe:</strong> Marketing & Story</p>
-                        <p><strong>Beschreibung:</strong> Verantwortlich für die Vermarktung, sowohl als auch für die Erstellung von Story Building 
-
-                        </p>
-                    </div>
-                </div>
-        
-        
-                <!-- Weitere Team-Mitglieder -->
+                        <p><strong>Beschreibung:</strong> Verantwortlich für Character Design, World Design und die visuellen Assets des Spiels.</p></div>
+                </article>
+                <article class="team-member">
+                    <img src="Bilder/Dario_pfb.jpg" alt="" class="team-photo" loading="lazy">
+                    <div class="team-info"><h3>Dario Melchart</h3>
+                        <p><strong>Aufgabe:</strong> Marketing &amp; Story</p>
+                        <p><strong>Beschreibung:</strong> Verantwortlich für Marketing und Storyentwicklung.</p></div>
+                </article>
             </div>
-        </section>        
+        </section>
     </main>
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2025 Sharktail Studio. Alle Rechte vorbehalten.</p>
-    </footer>
-    <script>
-        function toggleMenu() {
-            const navLinks = document.querySelector('.nav-links');
-            navLinks.classList.toggle('active');
-        }
-    </script>
+    <footer><p>&copy; 2026 Sharktail Studio. Alle Rechte vorbehalten.</p></footer>
 </body>
 </html>
